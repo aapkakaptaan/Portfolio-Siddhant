@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Campaign of Siddhant Rai</title>
+<meta name="claude:search" content="Interactive story portfolio for Siddhant Rai, a sales professional with a computer science background. A medieval war-painting campaign map where a banner marches through six chapters: university, a first solo build, TEDxKIIT, an SDR internship at Conversive, insurance sales at Soma, and the next SaaS campaign. Similar to an illustrated CV or storytelling portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#D9C497;--parch:#EBDDB8;--ink:#2B1B10;--muted:#5E4630;--crimson:#8E1B1B;--gold:#A87A1F;--slate:#34506B;--forest:#3F5A3A;--edge:#7A5A33;color-scheme:light;
+--head:"Cinzel","Trajan Pro",Georgia,serif;--body:"IM Fell English","Palatino Linotype",Palatino,Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16100A;--parch:#2A1E14;--ink:#EBDDBE;--muted:#BFA982;--crimson:#D26A5A;--gold:#D9A848;--edge:#8A6A3C;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16100A;--parch:#2A1E14;--ink:#EBDDBE;--muted:#BFA982;--crimson:#D26A5A;--gold:#D9A848;--edge:#8A6A3C;color-scheme:dark}
+*{box-sizing:border-box}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.15rem/1.65 var(--body);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:49;background:radial-gradient(ellipse at center,transparent 55%,rgba(40,20,5,.45))}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--crimson);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.1;letter-spacing:.02em}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:900;text-align:center;margin-bottom:.4rem}
+.rule{height:14px;margin:0 auto 1.5rem;max-width:320px;background:radial-gradient(circle,var(--gold) 3px,transparent 4px) center/100% 100% no-repeat,linear-gradient(var(--edge),var(--edge)) center/100% 2px no-repeat}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;font:700 .85rem var(--head);letter-spacing:.12em;text-transform:uppercase}
+.top button{font:inherit;background:none;border:2px solid var(--edge);color:var(--ink);padding:.3rem .8rem;cursor:pointer}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;padding:clamp(1.5rem,5vw,3.5rem) 0}
+.hero h1{font-size:clamp(2.6rem,8.5vw,6rem);font-weight:900;line-height:.95}
+.hero h1 small{display:block;font-size:.3em;font-weight:500;letter-spacing:.3em;color:var(--crimson);margin-bottom:.8rem}
+.tag{font-style:italic;font-size:clamp(1.2rem,2.4vw,1.6rem);max-width:30ch;margin:1.2rem 0 1.5rem;color:var(--muted)}
+.btn{display:inline-block;font:700 .95rem var(--head);letter-spacing:.08em;text-decoration:none;padding:.8rem 1.4rem;background:var(--crimson);color:#F6E9C9;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.btn.alt{background:var(--parch);color:var(--ink)}
+.btn:hover{transform:translate(-1px,-1px)}
+.shield{width:clamp(140px,22vw,230px);filter:drop-shadow(5px 6px 0 rgba(0,0,0,.35))}
+/* map */
+.maprow{position:relative;border:4px double var(--edge);background:var(--parch);padding:6px}
+.map{display:block;width:100%;height:auto}
+.wp{cursor:pointer}
+.wp circle{fill:var(--crimson);stroke:#2B1B10;stroke-width:3}
+.wp text{font:900 20px var(--head);fill:#F6E9C9;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.wp.on circle{fill:var(--gold)}.wp.on text{fill:#2B1B10}
+.wp:hover circle{stroke-width:5}
+.wp .lbl{font:700 15px var(--head);fill:#2B1B10;paint-order:stroke;stroke:#EBDDB8;stroke-width:4px;text-anchor:middle}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin:1.2rem 0}
+.tabs button{font:700 .78rem var(--head);letter-spacing:.06em;background:var(--parch);color:var(--ink);border:2px solid var(--edge);padding:.45rem .8rem;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--crimson);color:#F6E9C9;border-color:var(--ink)}
+/* scroll panel */
+.scroll{position:relative;background:var(--parch);border:3px solid var(--edge);padding:clamp(1.25rem,4vw,2.5rem);margin:0 clamp(.5rem,2vw,1.2rem);box-shadow:0 8px 0 rgba(0,0,0,.18)}
+.scroll:before,.scroll:after{content:"";position:absolute;left:-14px;right:-14px;height:18px;background:linear-gradient(var(--edge),var(--gold),var(--edge));border-radius:9px;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.scroll:before{top:-14px}.scroll:after{bottom:-14px}
+.meta{font:700 .85rem var(--head);letter-spacing:.14em;color:var(--crimson);text-transform:uppercase}
+.scroll h3{font-size:clamp(1.6rem,4vw,2.6rem);font-weight:900;margin:.4rem 0 1rem}
+.scroll p{margin:0 0 1rem;max-width:62ch}
+.scroll p:first-of-type:first-letter{font:900 3.4em/.8 var(--head);float:left;padding:.08em .1em 0 0;color:var(--crimson)}
+.spoils{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.2rem 0;padding:0;list-style:none}
+.spoils li{border:2px solid var(--ink);background:rgba(168,122,31,.18);padding:.5rem 1rem;min-width:120px}
+.spoils b{display:block;font:900 clamp(1.7rem,4vw,2.4rem)/1 var(--head);color:var(--crimson)}
+.spoils span{font-size:.95rem}
+.arms{font:700 .8rem var(--head);letter-spacing:.1em;text-transform:uppercase;margin:1.2rem 0 .5rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
+.chips li{border:2px solid var(--edge);padding:.15rem .8rem;background:var(--parch);font-size:1rem}
+.nav{display:flex;justify-content:space-between;gap:1rem;margin-top:1.5rem}
+.nav .btn[disabled]{opacity:.35;pointer-events:none}
+.fade{animation:unroll .5s ease both}
+@keyframes unroll{from{opacity:0;transform:translateY(10px)}}
+/* armoury */
+section{padding:clamp(2.5rem,7vw,4.5rem) 0}
+.racks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.rack{border:3px solid var(--edge);background:var(--parch);padding:1.4rem}
+.rack h3{font-size:1.2rem;margin-bottom:.2rem}.rack p{margin:0 0 .9rem;color:var(--muted);font-style:italic}
+.raven{text-align:center;padding:clamp(2rem,6vw,3.5rem);background:var(--slate);color:#F1E7CB;border:4px double #D9C497;margin-bottom:3rem}
+.raven h2{color:#F1E7CB}.raven p{max-width:46ch;margin:0 auto 1.5rem;font-style:italic}
+.raven .btn{background:#EBDDB8;color:#2B1B10;margin:.3rem}
+@media (max-width:700px){.hero{grid-template-columns:1fr}.shield{width:120px;order:-1}.wp .lbl{display:none}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none}html{scroll-behavior:auto}.btn:hover{transform:none}}
+@media print{body:before,body:after,.top button,.tabs,.nav,.maprow{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>S. Rai · The Chronicle</span><button id="theme" type="button" aria-label="Switch between day and night camp">Day / Night</button></header>
+  <main>
+  <div class="hero">
+    <div>
+      <h1><small>The Campaign of</small>Siddhant Rai</h1>
+      <p class="tag">From engineer-in-training to quota-carrying vanguard. Follow the banner across six chapters of my march.</p>
+      <a class="btn" href="#campaign">Begin the march</a>
+    </div>
+    <svg class="shield" viewBox="0 0 200 240" role="img" aria-label="Coat of arms: code, coin and scroll">
+      <path d="M10 10h180v110c0 60-50 95-90 112C60 215 10 180 10 120z" fill="#EBDDB8" stroke="#2B1B10" stroke-width="6"/>
+      <path d="M10 10h180v70H10z" fill="#8E1B1B"/><path d="M100 80v152C60 215 10 180 10 120V80z" fill="#34506B"/><path d="M100 80h90v40c0 60-50 95-90 112z" fill="#3F5A3A"/>
+      <path d="M10 10h180v110c0 60-50 95-90 112C60 215 10 180 10 120z" fill="none" stroke="#2B1B10" stroke-width="6"/>
+      <g font-family="Cinzel,Georgia,serif" font-weight="900" fill="#F1E7CB" text-anchor="middle"><text x="100" y="62" font-size="38">&lt;/&gt;</text><text x="55" y="150" font-size="44">$</text><text x="145" y="150" font-size="40">✉</text></g>
+    </svg>
+  </div>
+
+  <section id="campaign" aria-labelledby="ch">
+    <h2 id="ch">The Campaign Map</h2><div class="rule"></div>
+    <div class="maprow">
+      <svg class="map" id="map" viewBox="0 0 1000 470" role="group" aria-label="Campaign map with six chapters">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C8B27E"/><stop offset=".55" stop-color="#E3D2A4"/><stop offset="1" stop-color="#B8A06A"/></linearGradient>
+          <filter id="paint" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter>
+          <symbol id="castle" viewBox="0 0 60 50"><path d="M4 48V16h8v6h6v-6h8v-8h8v8h8v6h6v-6h8v32z" fill="#6B5237" stroke="#2B1B10" stroke-width="2"/><path d="M24 48V34a6 6 0 0112 0v14z" fill="#2B1B10"/></symbol>
+          <symbol id="tent" viewBox="0 0 50 40"><path d="M2 38L25 4l23 34z" fill="#8E1B1B" stroke="#2B1B10" stroke-width="2"/><path d="M25 38V22l-8 16z" fill="#2B1B10"/></symbol>
+        </defs>
+        <rect width="1000" height="470" fill="url(#sky)"/>
+        <g filter="url(#paint)">
+          <path d="M0 150l90-80 70 60 90-100 110 120 80-60 110 90 90-80 120 110 100-70 140 90V0H0z" fill="#9A8456" opacity=".55"/>
+          <path d="M0 230c120-40 200 30 330 0s210-60 330-10 240 30 340-20v300H0z" fill="#B9A872"/>
+          <path d="M0 300c150-30 250 40 400 10s260-40 400 0 140 20 200-10v170H0z" fill="#9C9560"/>
+          <path d="M-10 420c200-40 260 30 480-10s330 10 540-30" fill="none" stroke="#4E6F86" stroke-width="22" stroke-linecap="round" opacity=".7"/>
+          <g fill="#3F5A3A" opacity=".9"><circle cx="190" cy="330" r="18"/><circle cx="215" cy="345" r="14"/><circle cx="170" cy="350" r="13"/><circle cx="560" cy="270" r="16"/><circle cx="585" cy="285" r="13"/><circle cx="760" cy="410" r="17"/><circle cx="790" cy="420" r="13"/><circle cx="380" cy="150" r="15"/><circle cx="400" cy="165" r="12"/></g>
+        </g>
+        <use href="#castle" x="858" y="40" width="96" height="80"/>
+        <use href="#tent" x="58" y="395" width="60" height="48"/>
+        <path d="M120 150q40-14 80 0M520 90q30-10 60 0" stroke="#2B1B10" stroke-width="2" fill="none" opacity=".6"/>
+        <g id="segs" fill="none" stroke="#2B1B10" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round" opacity=".8"></g>
+        <g id="done" fill="none" stroke="#8E1B1B" stroke-width="5" stroke-linecap="round"></g>
+        <g id="wps"></g>
+        <g id="banner" style="pointer-events:none"><line x1="0" y1="0" x2="0" y2="-46" stroke="#2B1B10" stroke-width="4"/><path d="M0 -46h34l-9 11 9 11H0z" fill="#A87A1F" stroke="#2B1B10" stroke-width="2.5"/><circle r="5" fill="#2B1B10"/></g>
+      </svg>
+    </div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Chapters"></div>
+    <article class="scroll" id="panel" aria-live="polite"></article>
+  </section>
+
+  <section id="arms" aria-labelledby="ah">
+    <h2 id="ah">The Armoury</h2><div class="rule"></div>
+    <div class="racks">
+      <div class="rack"><h3>Blades of the trade</h3><p>Sales craft, sharpened in the field</p><ul class="chips"><li>Pipeline generation</li><li>Cold calling</li><li>Email outreach</li><li>LinkedIn social selling</li><li>Inbound qualification</li><li>ICP research</li><li>Market mapping</li><li>Discovery</li><li>Multi-threading</li><li>Objection handling</li><li>ABM</li><li>Stakeholder mapping</li></ul></div>
+      <div class="rack"><h3>Siege engines</h3><p>Tools that scale the outreach</p><ul class="chips"><li>Salesforce</li><li>Apollo</li><li>Clay</li><li>Klenty</li><li>Sales Navigator</li><li>HubSpot</li><li>Outreach</li><li>ZoomInfo</li><li>Notion</li><li>Claude</li></ul></div>
+      <div class="rack"><h3>The scholar’s quill</h3><p>The engineer I started as</p><ul class="chips"><li>Python</li><li>SQL</li><li>JavaScript</li><li>React</li><li>Node.js</li><li>MongoDB</li><li>ML basics</li><li>API concepts</li><li>Basic networking</li></ul></div>
+    </div>
+  </section>
+
+  <div class="raven">
+    <h2>Send a raven</h2><div class="rule"></div>
+    <p>I’m seeking a full-time SDR or AE seat at a SaaS company, and I’m happy to work US-timezone hours. If you’re hiring, I’d like to hear from you.</p>
+    <a class="btn" href="mailto:siddhantcreate@gmail.com">siddhantcreate@gmail.com</a><a class="btn" href="tel:+917380494071">+91 7380494071</a><a class="btn" href="https://linkedin.com/in/siddhantrai1" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  </main>
+</div>
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg',r=document.documentElement;
+document.getElementById('theme').addEventListener('click',function(){var d=r.getAttribute('data-theme');var dark=d?d==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.setAttribute('data-theme',dark?'light':'dark')});
+var P=[[110,380],[290,250],[480,360],[660,200],[820,330],[905,150]];
+var D=['M110,380 C170,300 220,330 290,250','M290,250 C350,300 420,420 480,360','M480,360 C540,300 560,140 660,200','M660,200 C720,260 740,360 820,330','M820,330 C890,300 860,200 905,150'];
+var C=[
+{t:'The Training Grounds',s:'KIIT, Bhubaneswar',m:'Sep 2022 to Apr 2026',n:'Camp',p:['I began as an engineer-in-training. Years of lectures and labs at KIIT ended in a B.Tech in Computer Science and a CGPA of 8.82.','Python, SQL and JavaScript were my first weapons, with a grounding in machine learning, APIs and networking. Code taught me how products really work, which would later help me hear what buyers mean when they describe what is broken.'],sp:[['8.82','CGPA'],['B.Tech','Computer Science']],ar:['Python','SQL','JavaScript','ML basics','API concepts','Basic networking']},
+{t:'The First Fortress',s:'PickNBuy, built alone',m:'A solo build',n:'Fort',p:['I did not know React, Node.js or MongoDB when I started. I learned them while building PickNBuy, an e-commerce clothing app, alone, from the first line to the live deployment.','Sign-in, product filters, a shopping cart and payments: the whole road a customer walks from browsing to checkout. It taught me to ship, and to see every purchase as a journey with places where people turn back.'],sp:[['1','builder, working solo'],['4','core features shipped']],ar:['React','Node.js','MongoDB','Vercel']},
+{t:'The Herald’s Quest',s:'Deputy Director, Speaker’s Connect, TEDxKIIT',m:'A side quest in student life',n:'Herald',p:['Before sales was my job, it was my side quest. I led speaker acquisition for TEDxKIIT: finding, qualifying and onboarding senior voices, including founders, CXOs and domain experts.','It ran on structured outreach, follow-up cadences and relationship care. I would call it SDR work before I knew the name for it.'],sp:[['5 to 10','senior speakers onboarded']],ar:['Outreach','Follow-up cadences','Relationship management']},
+{t:'The Vanguard',s:'Product Specialist, SDR Internship, Conversive',m:'Sep 2025 to Sep 2026',n:'Vanguard',p:['I joined Conversive to sell SMS and WhatsApp solutions and learned the field three ways: cold calls, email and LinkedIn. I built automated multi-touch sequences, researched ICPs, mapped markets and qualified inbound leads against them.','Then I ran the discovery calls, and handed Account Executives deals with the pain points, the stakeholder map and a suggested demo story already written. Late evenings kept me in step with US-based prospects.'],sp:[['5','SQLs every month'],['2','discovery-ready deals a month'],['+40%','reply rates'],['90%','demo conversion'],['50%','faster sales cycles']],ar:['Klenty','Claude','Apollo','Clay','Salesforce','Sales Navigator']},
+{t:'The Merchants’ Guild',s:'Business Operations Specialist, Soma',m:'Sep 2026 to now',n:'Guild',p:['Now I carry the banner for Soma, in business insurance. Leads come to me. My work is to listen, discover what the business really needs, follow up with structure, and close.','So far the ledger reads $400K in premium sold, $200K in commission revenue for Soma, and 51% of inbound leads turned into customers.'],sp:[['$400K','premium sold'],['$200K','commission revenue'],['51%','inbound conversion']],ar:['Discovery','Follow-ups','Inbound sales','Business insurance']},
+{t:'The Next Campaign',s:'SaaS, SDR or AE',m:'Where the banner points',n:'Castle',p:['The next fortress on my map is a full-time SDR or AE seat at a SaaS company: a high-velocity, quota-carrying role.','I bring technical depth for product-led discovery, a record of turning interest into pipeline, and readiness for US-timezone hours. If that sounds like your company, send a raven.'],sp:[],ar:['SDR','AE','SaaS','US-timezone hours']}
+];
+var segs=document.getElementById('segs'),done=document.getElementById('done'),wps=document.getElementById('wps'),banner=document.getElementById('banner'),tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+var sp=[],cum=[0],pn=[],cur=0,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,raf;
+D.forEach(function(d){var a=document.createElementNS(NS,'path');a.setAttribute('d',d);segs.appendChild(a);var b=document.createElementNS(NS,'path');b.setAttribute('d',d);b.setAttribute('stroke-dasharray','0 9999');done.appendChild(b);sp.push(a);pn.push(b);cum.push(cum[cum.length-1]+a.getTotalLength())});
+function at(L){L=Math.max(0,Math.min(cum[cum.length-1],L));var j=0;while(j<sp.length-1&&L>cum[j+1])j++;return sp[j].getPointAtLength(L-cum[j])}
+function paint(L){var p=at(L);banner.setAttribute('transform','translate('+p.x+','+p.y+')');pn.forEach(function(b,j){var len=sp[j].getTotalLength(),v=Math.max(0,Math.min(len,L-cum[j]));b.setAttribute('stroke-dasharray',v+' 9999')})}
+P.forEach(function(p,i){var g=document.createElementNS(NS,'g');g.setAttribute('class','wp');g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label','Chapter '+(i+1)+': '+C[i].t);
+g.innerHTML='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="20"/><text x="'+p[0]+'" y="'+p[1]+'">'+(i+1)+'</text><text class="lbl" x="'+p[0]+'" y="'+(p[1]+(i%2?-34:42))+'">'+C[i].n+'</text>';
+g.addEventListener('click',function(){go(i)});g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go(i)}});wps.appendChild(g);
+var t=document.createElement('button');t.type='button';t.setAttribute('role','tab');t.textContent=(i+1)+'. '+C[i].t;t.addEventListener('click',function(){go(i)});tabs.appendChild(t)});
+function esc(s){return s}
+function render(i){var c=C[i];var h='<div class="fade"><div class="meta">Chapter '+(i+1)+' · '+c.m+'</div><h3>'+c.t+'</h3><div class="meta" style="color:var(--muted)">'+c.s+'</div><div style="height:1rem"></div>'+c.p.map(function(x){return'<p>'+x+'</p>'}).join('');
+if(c.sp.length)h+='<ul class="spoils">'+c.sp.map(function(s){return'<li><b>'+s[0]+'</b><span>'+s[1]+'</span></li>'}).join('')+'</ul>';
+h+='<div class="arms">Arms carried</div><ul class="chips">'+c.ar.map(function(a){return'<li>'+a+'</li>'}).join('')+'</ul>';
+h+='<div class="nav"><button class="btn alt" type="button" id="prev"'+(i===0?' disabled':'')+'>Previous</button>'+(i<C.length-1?'<button class="btn" type="button" id="next">Onward</button>':'<a class="btn" href="mailto:siddhantcreate@gmail.com">Send a raven</a>')+'</div></div>';
+panel.innerHTML=h;var pv=document.getElementById('prev'),nx=document.getElementById('next');if(pv)pv.onclick=function(){go(i-1)};if(nx)nx.onclick=function(){go(i+1)}}
+function mark(i){Array.prototype.forEach.call(wps.children,function(g,k){g.classList.toggle('on',k===i)});Array.prototype.forEach.call(tabs.children,function(t,k){t.setAttribute('aria-selected',k===i?'true':'false')})}
+function go(i){if(i<0||i>=C.length)return;cancelAnimationFrame(raf);var from=cum[cur],to=cum[i];cur=i;mark(i);render(i);
+if(reduce||from===to){paint(to);return}
+var dur=Math.min(1800,400+Math.abs(to-from)*2.4),t0=performance.now();(function step(t){var k=Math.min(1,(t-t0)/dur);k=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;paint(from+(to-from)*k);if(k<1)raf=requestAnimationFrame(step)})(t0)}
+document.addEventListener('keydown',function(e){if(e.target.closest&&e.target.closest('#campaign')){if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)}});
+mark(0);render(0);paint(0);
+})();
+</script>
+</body>
+</html>
